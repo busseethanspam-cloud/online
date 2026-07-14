@@ -1,0 +1,70 @@
+{
+  "asset_count": 3,
+  "file_count": 1,
+  "assets": [
+    {
+      "name": "Trippy",
+      "id_type": "MATERIAL",
+      "files": [
+        "assets.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "assets_thumbnails/Material/trippy.webp",
+        "hash": "SHA256:d086cedb31c5507c840f30c128844b6c5a9180393bfe28221dcd1c3eaf084d76"
+      },
+      "meta": {
+        "catalog_id": "74fcd980-2468-4a63-91b8-231ffe6316f1"
+      }
+    },
+    {
+      "name": "Cool-Zanne",
+      "id_type": "MESH",
+      "files": [
+        "assets.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      }
+    },
+    {
+      "name": "Cool-Zanne",
+      "id_type": "OBJECT",
+      "files": [
+        "assets.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "assets_thumbnails/Object/cool-zanne.webp",
+        "hash": "SHA256:2587d686d0a986a88c2e4c952f2112c87dc27b73ce559608993a57a63fe9b693"
+      },
+      "meta": {
+        "catalog_id": "74fcd980-2468-4a63-91b8-231ffe6316f1",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              2.734375,
+              1.826467752456665,
+              1.96875
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "assets.blend",
+      "size_in_bytes": 160803,
+      "hash": "SHA256:939738cc6b9a28e25c0ff1192700074e891ac000ff60acf055f463034bcf39f4",
+      "blender_version": "5.2.44"
+    }
+  ]
+}

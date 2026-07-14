@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "asset_size_bytes": 160803,
+  "asset_count": 3,
+  "file_count": 1,
+  "pages": [
+    {
+      "url": "_v1/assets-00000.json",
+      "hash": "SHA256:ad8e86440db9fda63cff4713b99acd3226f86e03b4be522d00e9410902542b52"
+    }
+  ],
+  "catalogs": [
+    {
+      "path": "fromtheinternet",
+      "uuids": [
+        "74fcd980-2468-4a63-91b8-231ffe6316f1"
+      ],
+      "simple_name": "fromtheinternet"
+    }
+  ]
+}
